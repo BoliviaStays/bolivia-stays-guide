@@ -1,10 +1,10 @@
 {
   "base": "USD",
   "quote": "BOB",
-  "rate": 11.91,
-  "sourceDate": "2026-12-11",
-  "validFrom": "2026-12-11",
+  "rate": 11.87,
+  "sourceDate": "2026-12-14",
+  "validFrom": "2026-12-14",
   "validTo": null,
-  "fetchedAt": "2026-12-14T14:17:26.321Z",
+  "fetchedAt": "2026-12-15T12:01:56.617Z",
   "sourceUrl": "https://www.bcb.gob.bo/bcb_tco_publico_ultima_cotizacion.php"
 }
